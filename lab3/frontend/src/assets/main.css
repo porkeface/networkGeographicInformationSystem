@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light;
+  font-family: 'Microsoft YaHei UI', 'PingFang SC', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #102033;
+  background:
+    radial-gradient(circle at top left, rgba(19, 120, 187, 0.16), transparent 30%),
+    radial-gradient(circle at top right, rgba(50, 168, 82, 0.14), transparent 25%),
+    linear-gradient(180deg, #eef5fb 0%, #f8fbfd 56%, #f2f7fb 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}

@@ -17,6 +17,12 @@ class Settings(BaseSettings):
     default_wmts_format: str = "image/png"
     default_wfs_version: str = "1.0.0"
     default_wfs_output_format: str = "application/json"
+    cors_allow_origins: list[str] = Field(
+        default_factory=lambda: [
+            "http://127.0.0.1:5173",
+            "http://localhost:5173",
+        ]
+    )
 
     model_config = SettingsConfigDict(
         env_file=".env",
